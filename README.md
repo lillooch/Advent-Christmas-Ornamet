@@ -13,3 +13,6 @@ Autumn leaf style
 1 4017 io expander - $1.39
 1 50k ohm potentiometer - $0.89
 Total part price in USD = $3.77
+
+Manufacturing price on https://jlcpcb.com/ (for 5pc):
+$12.50
